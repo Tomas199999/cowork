@@ -193,6 +193,7 @@ export default function Home() {
                         {[
                           "Electricidad",
                           "Puesta a tierra (Res. 900/15)",
+                          "Mediciones de puesta a tierra",
                           "Medidores monofasicos y trifasicos",
                           "Informe tecnico",
                           "Habilitaciones de comercios",

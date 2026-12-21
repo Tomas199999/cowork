@@ -34,6 +34,11 @@ const serviciosDionicio = [
     desc: "Instalacion y certificacion de sistemas de puesta a tierra conforme a la resolucion 900/15.",
   },
   {
+    icon: Gauge,
+    name: "Mediciones de puesta a tierra",
+    desc: "Mediciones de puesta a tierra para industrias, colegios, locales comerciales, consorcios y oficinas.",
+  },
+  {
     icon: Plug,
     name: "Pedidos de medidores",
     desc: "Gestion de pedidos de medidores monofasicos y trifasicos ante la empresa distribuidora.",
@@ -67,6 +72,25 @@ const serviciosDionicio = [
     icon: HardHat,
     name: "Instalaciones en general",
     desc: "Instalaciones electricas, sanitarias y todo tipo de instalaciones tecnicas.",
+  },
+];
+
+const trabajosDionicio = [
+  {
+    src: "/dionicio-medicion-campo.jpeg",
+    alt: "Medicion de puesta a tierra con telurimetro multifuncion en predio deportivo",
+  },
+  {
+    src: "/dionicio-medicion-tablero.jpeg",
+    alt: "Medicion de resistencia de puesta a tierra en tablero electrico",
+  },
+  {
+    src: "/dionicio-tablero-rojo.jpeg",
+    alt: "Tablero electrico seccional con bomba de incendio y circuitos identificados",
+  },
+  {
+    src: "/dionicio-tablero-azul.jpeg",
+    alt: "Tablero electrico general con disyuntores y circuitos identificados",
   },
 ];
 
@@ -168,6 +192,31 @@ export default function ServiciosPage() {
                   Ejemplo de trabajo
                 </p>
               </div>
+            </div>
+          </div>
+
+          {/* Trabajos realizados */}
+          <div className="mt-10">
+            <h3 className="text-xl font-bold mb-1">Trabajos realizados</h3>
+            <p className="text-gray-600 text-sm mb-6">
+              Mediciones de puesta a tierra y tableros electricos en industrias,
+              colegios, locales comerciales y edificios.
+            </p>
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+              {trabajosDionicio.map((t) => (
+                <div
+                  key={t.src}
+                  className="relative aspect-[3/4] rounded-xl overflow-hidden border border-gray-200 bg-gray-50"
+                >
+                  <Image
+                    src={t.src}
+                    alt={t.alt}
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                  />
+                </div>
+              ))}
             </div>
           </div>
 
